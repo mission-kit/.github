@@ -12,5 +12,6 @@ Full setups built with Mission Kit, one repo each, written from scratch with pla
 |---|---|
 | [mini-runner](https://github.com/mission-kit/mini-runner) | An idle Android phone as a self-hosted CI runner for GitLab and GitHub, with a local status board. |
 | [night-shift](https://github.com/mission-kit/night-shift) | An unattended night of plan ticks across several repos, with budget caps and a morning report that only shows what is still open. |
+| [local-recipes](https://github.com/mission-kit/local-recipes) | An abliterated Qwen4 35B-A3B on your own Strix Halo machine: catalog recipe, memory budgets and same-machine benchmark numbers. |
 
 Recipe code is MIT. The Mission Kit name and mark are trademarks of Mission Kit.
