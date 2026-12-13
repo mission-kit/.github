@@ -24,10 +24,6 @@
 
 A hybrid development environment for Linux, where people and agents work together. Rust core, Tauri 2, project management and DevOps built in.
 
-```sh
-curl -fsSL https://colony.missionkit.io/install.sh | sh
-```
-
 </td>
 <td width="50%" valign="top">
 <a href="https://agent.missionkit.io"><img src="product-agent-kit-cli.jpg" alt="Blueprint of a jetpack propulsion system." width="100%"></a>
@@ -35,10 +31,6 @@ curl -fsSL https://colony.missionkit.io/install.sh | sh
 **[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)
 
 Plans, human gates and memory for Claude Code, Codex or Cursor, installed into your repo from the terminal.
-
-```sh
-npx @dadado/agent-kit-cli@latest install
-```
 
 </td>
 </tr>
@@ -49,10 +41,6 @@ npx @dadado/agent-kit-cli@latest install
 **[Mission Control](https://agent.missionkit.io/#mission-control)**
 
 The plan board for your agents, in the browser or inside your IDE. Ships with the CLI.
-
-```sh
-npx @dadado/agent-kit-cli dashboard
-```
 
 </td>
 <td width="50%" valign="top">
@@ -65,6 +53,26 @@ A turn-based game you play as you ship. Completed plans and deploys in Colony pa
 </td>
 </tr>
 </table>
+
+## Install
+
+Colony, on Linux:
+
+```sh
+curl -fsSL https://colony.missionkit.io/install.sh | sh
+```
+
+Agent Kit CLI, inside your repo (Node.js 22.12+):
+
+```sh
+npx @dadado/agent-kit-cli@latest install
+```
+
+Mission Control, in your browser:
+
+```sh
+npx @dadado/agent-kit-cli dashboard
+```
 
 ## Recipes
 
