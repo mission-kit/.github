@@ -15,17 +15,44 @@
 
 ## The suite
 
-**[Colony](https://colony.missionkit.io)** · [repo](https://github.com/mission-kit/colony)<br>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://colony.missionkit.io"><img src="screen-colony.png" alt="Colony window: file explorer, the current mission with its to-dos and progress bar, agent runs and a terminal." width="100%"></a>
+
+**[Colony](https://colony.missionkit.io)** · [repo](https://github.com/mission-kit/colony)
+
 A hybrid development environment for Linux, where people and agents work together. Rust core, Tauri 2, project management and DevOps built in.
 
-**[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)<br>
+</td>
+<td width="50%" valign="top">
+<a href="https://agent.missionkit.io"><img src="screen-agent-kit-cli.png" alt="A terminal running the Agent Kit slash commands next to Mission Control in a browser." width="100%"></a>
+
+**[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)
+
 Plans, human gates and memory for Claude Code, Codex or Cursor, installed into your repo from the terminal.
 
-**[Mission Control](https://agent.missionkit.io/#mission-control)**<br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://agent.missionkit.io/#mission-control"><img src="screen-mission-control.png" alt="Mission Control: the current mission with previous, current and next step, the flight log and the checklist." width="100%"></a>
+
+**[Mission Control](https://agent.missionkit.io/#mission-control)**
+
 The plan board for your agents, in the browser or inside your IDE. Ships with the CLI.
 
-**[Oligarchy](https://oligarchy.missionkit.io)** · alpha<br>
+</td>
+<td width="50%" valign="top">
+<a href="https://oligarchy.missionkit.io"><img src="screen-oligarchy.png" alt="Oligarchy: a hex map with colony structures, build timers and an incoming threat to respond to." width="100%"></a>
+
+**[Oligarchy](https://oligarchy.missionkit.io)** · alpha
+
 A turn-based game you play as you ship. Completed plans and deploys in Colony pay out in game resources.
+
+</td>
+</tr>
+</table>
 
 ## Install
 
