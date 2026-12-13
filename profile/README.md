@@ -15,44 +15,17 @@
 
 ## The suite
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://colony.missionkit.io"><img src="product-colony.jpg" alt="Blueprint of an outpost habitat assembly." width="100%"></a>
-
-**[Colony](https://colony.missionkit.io)** · [repo](https://github.com/mission-kit/colony)
-
+**[Colony](https://colony.missionkit.io)** · [repo](https://github.com/mission-kit/colony)<br>
 A hybrid development environment for Linux, where people and agents work together. Rust core, Tauri 2, project management and DevOps built in.
 
-</td>
-<td width="50%" valign="top">
-<a href="https://agent.missionkit.io"><img src="product-agent-kit-cli.jpg" alt="Blueprint of a jetpack propulsion system." width="100%"></a>
-
-**[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)
-
+**[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)<br>
 Plans, human gates and memory for Claude Code, Codex or Cursor, installed into your repo from the terminal.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://agent.missionkit.io/#mission-control"><img src="product-mission-control.jpg" alt="Blueprint of a heavy utility transport assembly." width="100%"></a>
-
-**[Mission Control](https://agent.missionkit.io/#mission-control)**
-
+**[Mission Control](https://agent.missionkit.io/#mission-control)**<br>
 The plan board for your agents, in the browser or inside your IDE. Ships with the CLI.
 
-</td>
-<td width="50%" valign="top">
-<a href="https://oligarchy.missionkit.io"><img src="product-oligarchy.jpg" alt="Blueprint of a downed starship fuselage." width="100%"></a>
-
-**[Oligarchy](https://oligarchy.missionkit.io)** · alpha
-
+**[Oligarchy](https://oligarchy.missionkit.io)** · alpha<br>
 A turn-based game you play as you ship. Completed plans and deploys in Colony pay out in game resources.
-
-</td>
-</tr>
-</table>
 
 ## Install
 
