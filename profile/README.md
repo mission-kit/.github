@@ -15,25 +15,56 @@
 
 ## The suite
 
-**[Colony](https://colony.missionkit.io)** · [repo](https://github.com/mission-kit/colony)<br>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://colony.missionkit.io"><img src="product-colony.jpg" alt="Blueprint of an outpost habitat assembly." width="100%"></a>
+
+**[Colony](https://colony.missionkit.io)** · [repo](https://github.com/mission-kit/colony)
+
 A hybrid development environment for Linux, where people and agents work together. Rust core, Tauri 2, project management and DevOps built in.
 
 ```sh
 curl -fsSL https://colony.missionkit.io/install.sh | sh
 ```
 
-**[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)<br>
-Run plans from the terminal with Claude Code, Codex or Cursor, and follow up from Mission Control in your browser.
+</td>
+<td width="50%" valign="top">
+<a href="https://agent.missionkit.io"><img src="product-agent-kit-cli.jpg" alt="Blueprint of a jetpack propulsion system." width="100%"></a>
+
+**[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)
+
+Plans, human gates and memory for Claude Code, Codex or Cursor, installed into your repo from the terminal.
 
 ```sh
-npx missionkit dashboard
+npx @dadado/agent-kit-cli@latest install
 ```
 
-**[Mission Control](https://agent.missionkit.io/#mission-control)**<br>
-The plan board and the Agent Kit slash commands inside your IDE. Ships with the CLI.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://agent.missionkit.io/#mission-control"><img src="product-mission-control.jpg" alt="Blueprint of a heavy utility transport assembly." width="100%"></a>
 
-**[Oligarchy](https://oligarchy.missionkit.io)** · alpha<br>
+**[Mission Control](https://agent.missionkit.io/#mission-control)**
+
+The plan board for your agents, in the browser or inside your IDE. Ships with the CLI.
+
+```sh
+npx @dadado/agent-kit-cli dashboard
+```
+
+</td>
+<td width="50%" valign="top">
+<a href="https://oligarchy.missionkit.io"><img src="product-oligarchy.jpg" alt="Blueprint of a downed starship fuselage." width="100%"></a>
+
+**[Oligarchy](https://oligarchy.missionkit.io)** · alpha
+
 A turn-based game you play as you ship. Completed plans and deploys in Colony pay out in game resources.
+
+</td>
+</tr>
+</table>
 
 ## Recipes
 
