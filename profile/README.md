@@ -15,17 +15,30 @@
 
 ## The suite
 
-**[Colony](https://colony.missionkit.io)** · [repo](https://github.com/mission-kit/colony)<br>
-A hybrid development environment for Linux, where people and agents work together. Rust core, Tauri 2, project management and DevOps built in.
-
-**[Agent Kit CLI](https://agent.missionkit.io)** · [repo](https://github.com/mission-kit/agent-kit)<br>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://agent.missionkit.io"><img src="projects/agent-kit.png" alt="Agent Kit CLI: plan, build, ship and maintain software from the terminal." width="100%"></a><br>
+<b><a href="https://agent.missionkit.io">Agent Kit CLI</a></b> · <a href="https://github.com/mission-kit/agent-kit">repo</a><br>
 Plans, human gates and memory for Claude Code, Codex or Cursor, installed into your repo from the terminal.
-
-**[Mission Control](https://agent.missionkit.io/#mission-control)**<br>
+</td>
+<td width="50%" valign="top">
+<a href="https://colony.missionkit.io"><img src="projects/colony.png" alt="Colony: people and agents ship together." width="100%"></a><br>
+<b><a href="https://colony.missionkit.io">Colony</a></b> · <a href="https://github.com/mission-kit/colony">repo</a><br>
+A hybrid development environment for Linux, where people and agents work together. Rust core, Tauri 2, project management and DevOps built in.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://agent.missionkit.io/#mission-control">Mission Control</a></b><br>
 The plan board for your agents, in the browser or inside your IDE. Ships with the CLI.
-
-**[Oligarchy](https://oligarchy.missionkit.io)** · alpha<br>
-A turn-based game you play as you ship. Completed plans and deploys in Colony pay out in game resources.
+</td>
+<td width="50%" valign="top">
+<b><a href="https://oligarchy.missionkit.io">Oligarchy</a></b><br>
+Alpha. A turn-based game you play as you ship. Completed plans and deploys in Colony pay out in game resources.
+</td>
+</tr>
+</table>
 
 ## Install
 
@@ -49,7 +62,28 @@ npx @dadado/agent-kit-cli dashboard
 
 ## Recipes
 
-Full setups built with Mission Kit, one repo each, written from scratch with placeholders: [mini-runner](https://github.com/mission-kit/mini-runner) turns an idle Android phone into a CI runner, [night-shift](https://github.com/mission-kit/night-shift) lets agents work your repos overnight, and [local-recipes](https://github.com/mission-kit/local-recipes) runs a local model on your own machine. More under the [`mission-recipe`](https://github.com/topics/mission-recipe) topic.
+Full setups built with Mission Kit, one repo each, written from scratch with placeholders. More under the [`mission-recipe`](https://github.com/topics/mission-recipe) topic.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/mission-kit/mini-runner"><img src="projects/mini-runner.png" alt="Mini Runner: stop paying for GitHub minutes." width="100%"></a><br>
+<b><a href="https://github.com/mission-kit/mini-runner">Mini Runner</a></b><br>
+Run CI on hardware you already own: an idle Android phone, a spare computer, a VPS.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/mission-kit/night-shift"><img src="projects/night-shift.png" alt="Night Shift: go to sleep with a backlog, wake up to green PRs and a morning report." width="100%"></a><br>
+<b><a href="https://github.com/mission-kit/night-shift">Night Shift</a></b><br>
+Agents work your repos overnight, inside a time window and a budget, with a morning report.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/mission-kit/local-recipes">Local Recipes</a></b><br>
+Run a local model on your own machine.
+</td>
+</tr>
+</table>
 
 ## Community
 
