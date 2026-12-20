@@ -62,7 +62,7 @@ npx @dadado/agent-kit-cli dashboard
 
 ## Recipes
 
-Full setups built with Mission Kit, one repo each, written from scratch with placeholders. More under the [`mission-recipe`](https://github.com/topics/mission-recipe) topic.
+Full setups built with Mission Kit, written from scratch with placeholders. More under the [`mission-recipe`](https://github.com/topics/mission-recipe) topic.
 
 <table>
 <tr>
@@ -80,7 +80,7 @@ Agents work your repos overnight, inside a time window and a budget, with a morn
 <tr>
 <td width="50%" valign="top">
 <b><a href="https://github.com/mission-kit/local-recipes">Local Recipes</a></b><br>
-Run a local model on your own machine.
+Run local models on your own machine.
 </td>
 </tr>
 </table>
